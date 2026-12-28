@@ -4,7 +4,7 @@ const M=(m,f)=>m.map((x,i)=>f(x,i)).join(''),di=i=>`data-i="${i}"`,hv=x=>x.a?anh
 const sv=(w,h,s)=>`<svg class="ve" viewBox="0 0 ${w} ${h}">${s}</svg>`,tx=(x,y,t,c='',a='middle')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${a}">${t}</text>`;
 const so_=s=>{const q=/^([\d.,/%]+(?:-[\d.,]+%?)?)\s*(.*)$/.exec(s);return q&&q[2]?`<b class="s${q[1].length>6?1:0}">${q[1]}<small>${q[2]}</small></b>`:`<b class="s${s.length>7?1:0}">${s}</b>`};
 // cảnh truyện: c nền chụp từ quán giấy, ai nhân vật đứng, l lời thoại [tên, lời, giấy nhớ]
-const NVT={Lan:'lan',Huy:'huy',Minh:'minh','Cô Hạnh':'hanh','Chú Ba':'ba','Chị Ngân':'ngan','Thầy Khôi':'khoi','Chú Bình':'binh','Chị Thu':'thu','Bác Sáu':'sau',Mai:'mai','Cô Mai':'mai','Thầy Quang':'quang','Anh Đức':'duc','Thảo':'thao',Nam:'nam','Đạt':'dat','Tuấn':'tuan',Long:'long','Đức':'duc',Quang:'quang'},TENV=Object.fromEntries(Object.entries(NVT).map(x=>[x[1],x[0]])),banV=()=>L.vai||'yen';
+const NVT={Lan:'lan',Huy:'huy',Minh:'minh','Cô Hạnh':'hanh','Chú Ba':'ba','Chị Ngân':'ngan','Thầy Khôi':'khoi','Chú Bình':'binh','Chị Thu':'thu','Bác Sáu':'sau','Anh Phong':'phong','Chị Vân':'van','Chị Loan':'loan','Trâm':'tram','Chú Dũng':'giamkhao',Mai:'mai','Cô Mai':'mai','Thầy Quang':'quang','Anh Đức':'duc','Thảo':'thao',Nam:'nam','Đạt':'dat','Tuấn':'tuan',Long:'long','Đức':'duc',Quang:'quang'},TENV=Object.fromEntries(Object.entries(NVT).map(x=>[x[1],x[0]])),banV=()=>L.vai||'yen';
 // đồ vật giấy, chưa có ảnh thì dùng nét vẽ
 const vat=n=>typeof DO=='object'&&DO.has(n)?`<img class="do" src="do/${n}.webp" alt="">`:ic(n);
 const HINH={
