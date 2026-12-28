@@ -13,7 +13,7 @@ const bq8=o=>({pt:o.a*o.g*o.p/1e5,hoa:Math.ceil(o.m*1e5/(o.g*o.p)-1e-9)});
 // ba người đoán số món bán được ở ba mức
 const nx8=R=>{if(R.filter(Boolean).length<3)return'Điền đủ ba hàng thì mới so được các mức bán.';const[a,b,c]=R.map(r=>r.tb);if(!(a<b&&b<c))return'Mức bán ít phải nhỏ hơn mức vừa, mức vừa nhỏ hơn mức nhiều. Bạn xem lại các hàng nhé.';return`Trung bình ba người đoán từ ${v8(a)} tới ${v8(c)} món. Nếu trả một lần đúng bằng tiền bản quyền của mức vừa mà chỉ bán được mức ít, bạn trả gấp ${v8(b/a)} lần so với trả theo phần trăm.`};
 BAI({
-ten:'Khai thác quyền tác giả và nhãn hiệu trong sản phẩm văn hóa',ra:'Danh mục quyền của sản phẩm và bản nháp các điều khoản chính để cấp phép',
+ten:'Khai thác quyền tác giả và nhãn hiệu trong sản phẩm văn hóa',ra:'Danh mục quyền và bản thỏa thuận với người vẽ',
 gio:'20 phút nghe, 25 phút hoạt động',muc:['Phân biệt tác giả, chủ sở hữu quyền tác giả và người đứng tên nhãn hiệu.','Lập danh mục quyền của một sản phẩm, ghi người làm ra, giấy tờ đang có và phần còn thiếu.','Tính tiền bản quyền theo hai cách trả ở ba mức bán, rồi viết nháp thỏa thuận cấp phép.'],
 canh:[
 {ten:'Nhóm Thảo muốn in hình nghé gốm lên áo',buoc:[
