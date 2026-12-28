@@ -385,3 +385,4 @@ body:not(.dangphat) .tgi{animation-play-state:paused}
 .m-luatsu .tuong::after,.m-xuongve .tuong::after,.m-cuocthi .tuong::after{display:none}
 .m-luatsu .nen2,.m-xuongve .nen2,.m-cuocthi .nen2{background:url(anh/giay.webp),repeating-linear-gradient(90deg,#b98e62 0 calc(28*var(--u)),#a87d53 0 calc(29*var(--u)));background-blend-mode:multiply}
 .m-luatsu .tranN,.m-xuongve .tranN{background:#e4e0d3}.m-cuocthi .tranN{background:#2f394d}
+#muc button,#muc .phu{grid-template-columns:33px minmax(0,1fr) auto;column-gap:5px}#chon{text-overflow:ellipsis}@media(max-width:480px){#chon{max-width:66vw}}
