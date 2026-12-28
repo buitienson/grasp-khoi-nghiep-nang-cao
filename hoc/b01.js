@@ -71,7 +71,7 @@ V('Lan','Vậy mình ghi là để sau, khi nào nhóm có tư cách pháp nhân
 ]},
 {ten:'Tính quy mô từ trên xuống',buoc:[
 V('Huy','Biết khách là ai rồi thì tính tiền đi. Mình làm sẵn đây: 329.200 quán, mỗi quán một năm sáu triệu, là gần hai nghìn tỷ.',{c:'cantin',ai:['huy','lan','minh']}),
-V('Huy','Mình khiêm tốn thôi, xin một phần trăm. Mười chín tỷ rưỡi một năm.'),
+V('Huy','Mình khiêm tốn thôi, xin một phần trăm. Gần hai mươi tỷ một năm.'),
 V('Minh','Một phần trăm là ba nghìn hai trăm chín mươi hai quán đấy. Cậu định gặp hết kiểu gì?'),
 S('Mình tính giúp Huy nhé. Cứ mười nơi gặp mới được một nơi trả tiền, nên muốn có 3.292 quán thì phải gặp gần 33.000 quán. Nhóm đang gặp mỗi tuần hai nơi. Tính ra hơn ba trăm năm mới xong.',{k:'ct',t:'Thời gian cần để có 3.292 quán trả phí',m:[['3.292','quán cần có, bằng 1%'],'×',['10','quầy gặp để được một quầy'],':',['2','quầy gặp mỗi tuần'],'=',['16.460','tuần, khoảng 316 năm']],p:'Tỷ lệ một phần mười và hai quầy mỗi tuần là số giả định của nhóm Lan'}),
 V('Huy','Ờ. Thôi, mình rút lại chữ khiêm tốn.',{c:'cantin',ai:['huy','minh','lan']}),
