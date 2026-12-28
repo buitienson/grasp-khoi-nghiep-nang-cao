@@ -1,13 +1,15 @@
 // Hoạt động trong bài: HD[k](el,dữ liệu,xong)
 const HD={};let Q3=null;const naQ=()=>Q3??=import('./quan3d.js');
 // tiếng nhân vật trong hoạt động: THOAI = {lời: tệp}, nằm cùng tệp mốc giọng của buổi
-const aT=new Audio,thoaiT=s=>new Promise(r=>{aT.pause();const f=typeof THOAI=='object'&&THOAI[s];if(!f)return r(0);aT.muted=au.muted;aT.src=f;aT.onended=()=>r(1);aT.onerror=()=>r(0);aT.play().catch(()=>r(0))});
+// môi nhân vật trong hoạt động mở theo tiếng thoại, hết tiếng thì khép
+let moiTr=false,moiL=0;const baoMoi=b=>{if(b!==moiTr){moiTr=b;document.dispatchEvent(new CustomEvent('moi',{detail:b}))}},moiT=f=>{const l=++moiL,m=(typeof MOITH=='object'&&MOITH[f])||null,q=()=>{if(l!=moiL)return;if(aT.ended||aT.error)return baoMoi(false);baoMoi(!aT.paused&&moMoi(m,aT.currentTime));requestAnimationFrame(q)};q()};
+const aT=new Audio,thoaiT=s=>new Promise(r=>{aT.pause();const f=typeof THOAI=='object'&&THOAI[s];if(!f)return r(0);aT.muted=au.muted;aT.src=f;aT.onended=()=>r(1);moiT(f.split('/').pop());aT.onerror=()=>r(0);aT.play().catch(()=>r(0))});
 const nutTiep=(el,xong,t='Học tiếp')=>{const b=document.createElement('button');b.type='button';b.className='nut';b.textContent=t;b.onclick=xong;el.append(b);b.scrollIntoView({block:'nearest'});return b};
 const naP=()=>P3??=import('./phong3d.js');let P3=null;
 const NVB={Lan:'lan',Huy:'huy',Minh:'minh','Cô Hạnh':'hanh','Chủ quán':'hanh','Chú Bình':'binh','Chị Thu':'thu','Cô Mai':'mai','Thầy Quang':'quang','Anh Đức':'duc','Chị Ngân':'ngan','Thầy Khôi':'khoi','Thảo':'thao','Tuấn':'tuan','Đạt':'dat','Anh Long':'long','Bác Sáu':'sau','Chú Ba':'ba',Nam:'nam','Yến':'yen'};
 // dựng cảnh 3D theo d.canh: 'quan' (mặc định), 'hop' phòng họp, 'san' hội trường
 // cảnh giấy nhiều lớp (canh.js) dùng trong hoạt động, cùng cách gọi với cảnh 3D
-const canhG=(H,d)=>{const w=document.createElement('div');w.className='giayT';const C=CANH(d.canh,false);w.innerHTML=C[0]+'<div class="cg nguoi"><div class="tgi"><div class="dan"></div></div></div>'+C[1];H.append(w);const D=w.querySelector('.dan');
+const canhG=(H,d)=>{const w=document.createElement('div');w.className='giayT';const C=CANH(d.canh,false);w.innerHTML=C[0]+'<div class="cg nguoi"><div class="tgi"><div class="dan"></div></div></div>'+C[1];H.append(w);const ngheMoi=e=>{if(!w.isConnected)return document.removeEventListener('moi',ngheMoi);w.classList.toggle('mm',e.detail)};document.addEventListener('moi',ngheMoi);const D=w.querySelector('.dan');
  const co=()=>{const a=H.clientWidth,b=H.clientHeight,r=a>620,s=Math.max(b/900,a/(r?1180:1500)),g=r?a*.33:a/2;w.style.transform=`scale(${s})`;w.style.left=Math.max(a-1600*s,Math.min(0,g-800*s))+'px';w.style.top=b-900*s+'px'};co();const R=new ResizeObserver(co);R.observe(H);
  return{nguoi:l=>{D.className='dan n'+l.length;D.innerHTML=l.map(([t,a])=>`<figure class="tn" data-t="${t}"><img class="p1" src="nv/${a}-nghe.webp" alt=""><img class="p2" src="nv/${a}-noi.webp" alt=""></figure>`).join('')},noi:t=>D.querySelectorAll('.tn').forEach(x=>x.classList.toggle('noi',x.dataset.t==t)),nhin(){},gio(){},dung(){R.disconnect();w.remove()}}};
 const canh3=async(H,d,o)=>{if(GM[d.canh])return canhG(H,d);const m=await naQ();if(!m.coBan())throw 0;await Promise.race([document.fonts.load('600 40px "Be Vietnam Pro"','Cơm trưa cô Hạnh đỗ uống ơưăâêô'),new Promise(r=>setTimeout(r,2500))]).catch(()=>{});if(!H.isConnected)return null;const c=d.canh||'quan';return c=='quan'?m.quan(H,{bien:d.bien,...o}):(await naP()).phong(H,{kieu:c,man:d.man,bang:d.bang,...o})};
