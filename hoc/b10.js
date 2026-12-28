@@ -11,7 +11,7 @@ const dot10=o=>({mot:o.a/(o.v+o.a)*100,hai:(o.a+o.b)/(o.v+o.a+o.b)*100});
 const nx10=R=>{const T=['số khách','tiền thu','tiền chi'],c=[0,1,2].filter(i=>R[i]);if(c.length<3)return c.length?`Xong ${c.length} trên 3 dòng rồi, bạn tìm tiếp nhé.`:'';const l=c.filter(i=>R[i].le>1e-9);if(!l.length)return'Cả ba dòng đều khớp. Bạn nhờ người khác cộng lại một lần rồi ghi ngày dò.';const k=i=>R[i].le/Math.max(...R[i].a),m=l.reduce((a,b)=>k(b)>k(a)?b:a),a=R[m].a;return`Có ${l.length} trên 3 dòng chưa khớp. Lệch nhiều nhất là ${T[m]}, hồ sơ ghi ${v10(a[0])}, sổ ghi ${v10(a[1])}, giấy gốc cộng ra ${v10(a[2])}. Bạn tìm xem ba nơi có cùng tháng và cùng cách đếm không.`};
 BAI({
 ten:'Thẩm định, đàm phán và kế hoạch 90 ngày',ra:'Danh mục giấy tờ, nguồn số liệu và kế hoạch 90 ngày',
-gio:'20 phút nghe, 25 phút hoạt động',muc:['Soạn sáu nhóm giấy tờ cho người góp vốn xem, có người giữ và ngày cập nhật.','Dò một con số trong hồ sơ ngược về giấy gốc, và báo sớm chuyện chưa ổn kèm ngày sửa xong.','Ghi trước mức nhường được và mức không ký, rồi lập kế hoạch 90 ngày có con số, người lo và điều kiện dừng.'],
+gio:'20 phút nghe, 25 phút hoạt động',muc:['Soạn sáu nhóm giấy tờ cho người góp vốn xem, có người giữ và ngày cập nhật.','Dò một con số trong hồ sơ ngược về giấy gốc, và báo sớm chuyện chưa ổn kèm ngày sửa xong.','Ghi trước mức nhường được, mức không ký, rồi lập kế hoạch 90 ngày.'],
 canh:[
 {ten:'Số quán trong file của Huy và sổ của Lan',buoc:[
 V('','Anh Phong kéo ghế ngồi giữa Lan với Huy. Cuốn sổ thu phí mở ra một bên, máy tính của Huy đặt bên kia, còn tờ hồ sơ thì anh vẫn cầm trên tay.',{c:'phong',ai:["phong", "lan", "huy"],tu:{"lan": "so", "huy": "go"}}),
