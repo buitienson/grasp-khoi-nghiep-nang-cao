@@ -113,6 +113,7 @@ hoi:['ngan',['Đọc tình huống và câu hỏi','Bấm một phương án','C
 sadien:['lan',['Nghe các nhân vật nói chuyện','Đến lượt bạn, chọn một phương án','Xem chuyện diễn ra tiếp theo lựa chọn đó'],'Chọn chưa hợp lý thì quay lại chọn cách khác.'],
 khaosat:['thao',['Chọn câu trả lời đúng với bạn','Ô chữ có thể bỏ trống','Bấm Gửi phiếu để học tiếp'],''],
 ph:['minh',['Điền từng ô cho dự án của chính bạn','Chưa có dự án thì điền thử cho nhóm quán cơm','Bấm in hoặc lưu lại để mang tới buổi lớp'],'Nội dung tự lưu trên máy của bạn.'],
+dolap:['huy',['Chuẩn bị đồ như lời dặn trên màn hình','Đo rồi gõ số vào bảng','So các hàng số, viết một câu kết luận'],'Chưa có đồ thì để tới tối làm, số đã gõ vẫn còn đấy.'],
 tuluan:['khoi',['Đọc câu hỏi','Viết như đang kể cho bạn cùng nhóm','Bấm Xem gợi ý rồi sửa lại nếu cần'],'Bài viết tự lưu trên máy của bạn.'],
 kt:['ngan',['Trả lời lần lượt từng câu','Chọn sai thì đọc gợi ý, chọn lại','Xong câu cuối thì xem kết quả'],'Muốn xem lại bài, bấm vào phần tương ứng ở mục lục.']};
 const huongDan=(ten,loai,batDau)=>{const h=HDAN[loai];if(!h)return batDau();const[lo,tua]=ten.includes(': ')?ten.split(': '):['',ten];$('hoi').innerHTML=`<div class="hdan"><img src="nv/${h[0]}-noi.webp" alt=""><div>${lo?`<p class="loai">${lo}</p>`:''}<h2>${tua}</h2><ol>${h[1].map(x=>`<li>${x}</li>`).join('')}</ol>${h[2]?`<p class="n">${h[2]}</p>`:''}<button type="button" class="nut">Bắt đầu</button></div></div>`;$('hoi').querySelector('.nut').onclick=()=>{$('hoi').innerHTML='';batDau()}};

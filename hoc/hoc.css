@@ -370,3 +370,6 @@ body:not(.dangphat) .tgi{animation-play-state:paused}
 /* sân trường đại học, xưởng làng nghề */
 .truongdh{background:url(anh/giay.webp),linear-gradient(#bcd6dc,#eaead6 62%,#c3cba2 62%);background-blend-mode:multiply}.truongdh .giua>s{background:url(anh/giay.webp),linear-gradient(#8f9f68 0 26px,#cfc8b8 26px 212px,#9aa573 212px);background-blend-mode:multiply}
 .langnghe{background:url(anh/giay.webp),linear-gradient(#e6d3ac,#efe0bd);background-blend-mode:multiply}.langnghe .giua>s{background:url(anh/giay.webp),linear-gradient(rgba(50,30,15,.3),rgba(50,30,15,0) 30%),repeating-linear-gradient(90deg,#b9825a 0 238px,#a87349 238px 240px);background-blend-mode:multiply}
+
+/* luồng trên điện thoại: hình nằm bên phải thẻ, bốn bước vẫn vừa màn */
+.doc .lg2{gap:22px!important}.doc .lg2>div{position:relative;padding-right:130px!important}.doc .lg2 .do{position:absolute;right:20px;top:50%;margin-top:-44px;width:88px!important;height:88px!important}
