@@ -1,1 +1,1 @@
-const TEN=["Phân khúc khách hàng và quy mô thị trường","Ra quyết định khi bằng chứng chưa đủ","Thiết kế bản thử và bán trước","Phân tích kết quả thử và tỷ lệ giữ chân","Hiệu quả kinh tế trên từng khách hàng"],DS_TIENG=[1];
+const TEN=["Phân khúc khách hàng và quy mô thị trường","Ra quyết định khi bằng chứng chưa đủ","Thiết kế bản thử và bán trước","Phân tích kết quả thử và tỷ lệ giữ chân","Hiệu quả kinh tế trên từng khách hàng","Mô hình tài chính 12 tháng"],DS_TIENG=[1];
